@@ -56,7 +56,7 @@
     {
         "author": "Qutalin",
         "mod_name": "nophenia — firstperson",
-        "description": "lets you play nophenia in first-person view",
-        "download_url": "https://github.com/Qutalin/nophenia-firstperson/releases/download/nophenia-firstperson/firstperson.zip"
+        "description": "Allows you to play nophenia in first-person view. Press F10 to activate it.",
+        "download_url": "https://github.com/Qutalin/nophenia-firstperson/releases/download/nophenia-firstperson-1.1/firstperson.zip"
     }
 ]
