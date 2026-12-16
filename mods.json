@@ -52,5 +52,11 @@
         "mod_name": "More Moves for Nia",
         "description": "Hold ~ to open a move wheel: duck sit, V sit, chair sit, hi every nia, sit, smile, stand.",
         "download_url": "https://github.com/Luoury/more-moves-for-nia/releases/latest/download/MoreMovesForNia.zip"
+    },
+    {
+        "author": "Qutalin",
+        "mod_name": "nophenia — firstperson",
+        "description": "lets you play nophenia in first-person view",
+        "download_url": "https://github.com/Qutalin/nophenia-firstperson/releases/download/nophenia-firstperson/firstperson.zip"
     }
 ]
